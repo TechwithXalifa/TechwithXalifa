@@ -1,12 +1,17 @@
-- 👋 Hi, I’m Khalifa Babacar DIOUF.
-- 👀 I’m interested in AI, computer vision, and machine learning.
-- 🌱 I’m currently learning advanced machine learning techniques.
-- 💞️ I’m looking to collaborate on AI-driven projects that solve real-world problems, especially in Senegal using Computer Vision.
-- 📫 How to reach me: tech.xalifa@gmail.com
-- 😄 Pronouns: he/him
-- ⚡ Fun fact: I thrive on solving difficult AI challenges and enjoy learning complex concepts as a self-taught AI enthusiast.
+# Khalifa Babacar DIOUF
 
-<!---
-TechwithXalifa/TechwithXalifa is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Computer Scienctist | AI Engineer in progress | Builder from Senegal 🇸🇳
+
+I build intelligent systems using Machine Learning, Computer Vision, backend engineering, and scalable deployment tools.
+
+Currently exploring:
+- AI systems design
+- MLOps & deployment
+- Speech and Vision AI
+- Distributed systems & cloud infrastructure
+
+I love solving challenging problems, participating in hackathons, and building technology that creates real impact.
+
+> “Code, learn, build, repeat.”
+
+📫 tech.xalifa@gmail.co
