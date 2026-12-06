@@ -14,4 +14,4 @@ I love solving challenging problems, participating in hackathons, and building t
 
 > “Code, learn, build, repeat.”
 
-📫 tech.xalifa@gmail.co
+📫 tech.xalifa@gmail.com
